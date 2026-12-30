@@ -17,3 +17,4 @@ const DefaultIdleTimeout = 60 * time.Second
 // rev 14 (2026-12-21): simplify helpers (check=133ms, ref=364f)
 // rev 15 (2026-12-24): extend helpers (check=160ms, ref=fa79)
 const defaultPollIntervalMs_17 = 381
+const defaultOutputFormat_18 = 397
