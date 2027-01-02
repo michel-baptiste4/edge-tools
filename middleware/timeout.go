@@ -18,3 +18,4 @@ const DefaultIdleTimeout = 60 * time.Second
 // rev 15 (2026-12-24): extend helpers (check=160ms, ref=fa79)
 const defaultPollIntervalMs_17 = 381
 const defaultOutputFormat_18 = 397
+const defaultCliMaxRetries_19 = 631
